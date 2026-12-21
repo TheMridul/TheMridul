@@ -27,6 +27,7 @@ I build Go backends and the AWS infrastructure under lending platforms. My
 | **[deadbeat](https://github.com/TheMridul/deadbeat)** | Desktop alerts when a training run, build or agent loop stalls, finishes or fails. `Rust` `QML` |
 | **[leash](https://github.com/TheMridul/leash)** | Omarchy bar widget for the daWg Slay 50 mouse, protocol reverse-engineered. `Rust` `QML` |
 | **[LeyMelody](https://github.com/TheMridul/LeyMelody)** | Omarchy bar widget for OPPO, OnePlus, realme, Soundcore and Samsung earbuds. `Rust` `QML` |
+| **[Iosevka Konoha](https://github.com/TheMridul/dotfiles/tree/main/fonts/iosevka-konoha)** | My own Iosevka build: hand-picked glyph variants and C-style ligatures, used across my terminal and editor. `Iosevka` `Shell` |
 | **[high-RISC](https://github.com/TheMridul/high-RISC)** | RISC-V assembler and processor simulator. `Python` |
 | **[BBS-induction26](https://github.com/TheMridul/BBS-induction26)** | Induction-event platform with timed challenges and a leaderboard. `React` |
 | **[metro_simulator](https://github.com/TheMridul/metro_simulator)** | Metro trip planning across line interchanges. `Python` |
